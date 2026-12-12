@@ -1,0 +1,26 @@
+GC GLICO - diário de glicemia, peso e remédios
+
+INSTALAR (a partir do endereço publicado)
+- Android (Chrome): abra o endereço > menu (três pontinhos) > Instalar app.
+- iPhone (Safari): abra o endereço > Compartilhar > Adicionar à Tela de Início.
+
+NUVEM E LOGIN
+- Aba Remédios > Conta e nuvem (ou botão "Entrar com Google" no topo).
+- Depois de entrar, os registros são sincronizados com a sua conta (Firebase, servidor em São Paulo).
+- Em outro celular ou após reinstalar, entre com a mesma conta e os dados voltam.
+- Só o e-mail autorizado nas regras do banco consegue ler e gravar. Outra conta Google recebe "Conta sem permissão".
+- Sem internet o app continua funcionando; a sincronização acontece quando a conexão volta.
+- "Sair" mantém os dados no aparelho, mas para de sincronizar.
+
+BACKUP EM ARQUIVO
+- Aba Remédios > Backup dos dados. Guarde um arquivo de vez em quando (Drive, e-mail ou WhatsApp).
+
+AVISOS
+- O app registra doses, mas nunca calcula doses. Siga a orientação do seu médico.
+- O app não envia alarmes de remédio. Use o despertador do celular.
+
+PARA O ADMINISTRADOR (Guto)
+- Projeto Firebase: gc-glico. Login Google ativado. Firestore em southamerica-east1.
+- Regras: acesso em users/{uid}/... somente para o e-mail autorizado.
+- Domínio autorizado para login: gcmarcenaria.github.io.
+- Para liberar outra pessoa, é preciso trocar o e-mail nas regras do Firestore.
